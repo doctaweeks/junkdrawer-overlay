@@ -10,7 +10,6 @@ if [[ ${PV} == 9999 ]]; then
 	inherit git-r3
 	EGIT_REPO_URI="https://github.com/SpartanJ/efsw"
 else
-	SRC_URI=""
 	KEYWORDS="~amd64"
 fi
 
