@@ -5,7 +5,7 @@ EAPI=8
 
 inherit autotools
 
-DESCRIPTION="A bruteforce cracker for LUKS encrypted volumes."
+DESCRIPTION="A bruteforce cracker for LUKS encrypted volumes"
 HOMEPAGE="https://github.com/glv2/bruteforce-luks"
 SRC_URI="https://github.com/glv2/${PN}/archive/${PV}.tar.gz -> ${P}.tar.gz"
 
